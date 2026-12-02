@@ -1,0 +1,34 @@
+body {
+    background-color: pink;
+    font-family: Arial;
+}
+
+h1 {
+    color: purple;
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: blue;
+}
+
+p {
+    color: darkgreen;
+}
+
+.my-work {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.work-card {
+  background-color: #ffdccc;
+  padding: 20px;
+  border-radius: 15px;
+  width: 30%;
+  text-align: center;
+  box-shadow: 3px 3px 8px gray;
+}

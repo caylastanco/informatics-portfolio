@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cayla Stanco's About Me</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+
+    <h1>Welcome to My Page!</h1>
+
+    <h2>About Me</h2>
+
+    <p>
+        Hi! My name is Cayla Stanco, and I am from Long Island, New York.
+        I am currently studying Public Relations at Indiana University.
+        I enjoy spending time with my friends, listening to music, and working out.
+    </p>
+
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Hanging out with friends</li>
+        <li>Listening to music</li>
+        <li>Working out</li>
+    </ul>
+
+    <h2>My Monday/Wednesday Class Schedule</h2>
+
+    <ol>
+        <li>Informatics: 9:35 AM - 10:50 AM</li>
+        <li>Health, Sex, and Gender: 2:20 PM - 3:35 PM</li>
+        <li>Media: 3:55 PM - 5:10 PM</li>
+      <a href="work.html">Check out my informatics work</a>
+    </ol>
+
+    <details>
+        <summary>A Fun Fact About Me</summary>
+        <p>I have an older sister!</p>
+    </details>
+
+    <h2>My Animated Art</h2>
+    <p>Here is a colorful circle that moves and bounces around the screen!</p>
+
+    <div id="animation"></div>
+
+    <script>
+        let x = 200;
+        let y = 200;
+        let speedX = 3;
+        let speedY = 2;
+        let circleSize = 50;
+        let colorChange = 0;
+
+        function setup() {
+            let canvas = createCanvas(400, 400);
+            canvas.parent("animation");
+            colorMode(HSB, 360, 100, 100);
+        }
+
+        function draw() {
+            background(0, 0, 15);
+
+            x = x + speedX;
+            y = y + speedY;
+
+            if (x > width - circleSize / 2 || x < circleSize / 2) {
+                speedX = speedX * -1;
+            }
+
+            if (y > height - circleSize / 2 || y < circleSize / 2) {
+                speedY = speedY * -1;
+            }
+
+            colorChange = (colorChange + 1) % 360;
+
+            fill(colorChange, 80, 100);
+            noStroke();
+            circle(x, y, circleSize);
+
+            fill(0, 0, 100);
+            circle(mouseX, mouseY, 15);
+        }
+    </script>
+<a href="work.html">Check out my informatics work</a>
+</body>
+</html>
